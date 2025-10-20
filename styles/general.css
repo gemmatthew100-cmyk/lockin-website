@@ -1,0 +1,14 @@
+body{
+    padding-top: 90px;
+    padding-left: 100px;
+    padding-right: 40px;
+}
+
+
+.body-container{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    justify-content: space-evenly;
+}
+

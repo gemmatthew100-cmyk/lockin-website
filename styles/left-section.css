@@ -1,0 +1,206 @@
+
+.pomodoro-container{
+    display: flex;
+    flex-direction: column;
+    width: 480px;
+    margin-right: 150px;
+    justify-content: space-between;
+}
+
+
+.pomodoro-timer{
+    height: 310px;
+    background-color: rgb(211, 211, 211);
+    border-radius: 10px;
+    
+}
+
+.settings-and-buttons{
+    display: flex;
+    flex-direction: row;
+    height: 80px;
+    align-items: center;
+    justify-content: space-evenly;
+    padding-left: 50px;
+    
+}
+
+.pomodoro-button,
+.break-button{
+    background-color: 	rgb(177, 167, 166);
+    border: none;
+    width: 120px;
+    height: 30px;
+    font-size: 15px;
+    border-radius: 10px;
+    transition: background-color 0.15s;
+    cursor: pointer;
+}
+
+.pomodoro-button:hover,
+.break-button:hover{
+    background-color: rgb(122, 115, 114);
+    color: rgb(206, 206, 206);
+}
+
+.pomodoro-button:active,
+.break-button:active{
+    opacity: 0.5;
+}
+
+.settings-button{
+    background-color: rgb(211, 211, 211);
+    border-radius: 40px;
+    padding-left: 1px;
+    padding-top: 1px;
+    width: 53px;
+    height: 53px;
+    border: none;
+    position: relative;
+    cursor: pointer;
+    
+}
+
+.cog-image{
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 50px;
+    margin-right: 20px;
+    border-radius: 40px;
+    transition: opacity 0.15s;
+}
+
+.black-cog-image{
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 50px;
+    margin-right: 20px;
+    border-radius: 40px;
+    transition: content 0.15s;
+    opacity: 0;
+    transition: opacity 0.15s;
+
+}
+
+.cog-image:hover{
+    opacity: 0;
+}
+
+.black-cog-image:hover{
+    opacity: 1;
+}
+
+.black-cog-image:active{
+    opacity: 0.65;
+}
+
+.timer{
+    display: flex;
+  
+    height: 120px;
+    color: 	rgb(2, 62, 138);
+    font-size: 80px;
+    font-weight: 550px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    justify-content: center;
+    align-items: center;
+}
+
+.start-pause-button{
+    display: flex;
+    height: 80px;
+    align-items: center;
+    justify-content: center;
+}
+
+.start-button{
+    height: 80px;
+    cursor: pointer;
+    transition: opacity 0.15s;
+}
+
+.start-button:hover{
+    opacity: 0.75;
+}
+
+.start-button:active{
+    opacity: 0.6;
+}
+
+
+.mp3-player{
+    background-color: rgb(211, 211, 211);
+    height: 110px;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+
+.album-cover{
+    height: 90px;
+}
+
+.equalizer-image{
+    width: 300px;
+}
+
+.mp3-player > .start-button{
+    height: 65px;
+}
+
+
+.sticky-notes-section{
+    display: flex;
+    flex-direction: row;
+    width: 400px;
+    
+}
+
+.sticky-note1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 135px;
+    height: 135px;
+    border-radius: 5px;
+    background-color: rgb(97, 165, 194);
+    margin-right: 20px;
+}
+
+.sticky-note-description{
+    color: white;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.sticky-note2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 135px;
+    height: 135px;
+    border-radius: 5px;
+    background-color: rgb(211, 211, 211);
+    cursor: pointer;
+    transition: background-color 0.15s;
+}
+
+.sticky-note2:hover{
+    background-color: rgb(168, 162, 162);
+}
+
+.sticky-note2:active{
+    opacity: 0.7;
+}
+
+.add-sticky-note{
+    height: 80px;
+}
